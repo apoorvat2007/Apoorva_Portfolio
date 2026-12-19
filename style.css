@@ -128,25 +128,25 @@ nav a:hover {
 
 .pixelme img {
     display: block;
-     width: clamp(450px, 50vw, 600px);
+    width: clamp(450px, 50vw, 600px);
     max-width: 100%;
     height: auto;
 }
 .myphoto img{
     display: block;
-    width: min(500px, 70vw);
-    height: min(500px, 70vw);
+    width: min(300px, 70vw);
+    height: min(300px, 70vw);
     max-width: 100%;
     object-fit: cover;
     border-radius: 50%;
 }
 .sun {
      position:absolute;
-    top: clamp(-20px, 50vw, 150px);
-    left: 20px;
+    top: clamp(54px, 50vw, 70px );
+    left: clamp(-24px, 50vw, 70px );
    height: auto;
     z-index: 2;
-    width: clamp(50px, 50vw, 150px);
+    width: clamp(20px, 50vw, 150px);
     animation: spin 15s  infinite;
     transform-origin: center;
 }
@@ -181,18 +181,7 @@ nav a:hover {
         transform: translateY(-8px);
     }
 }
-.pi img{
-    width:20px;
-}
-.pi {
-    top: 20px;
-    right:-90px;
-     width: 20px;
-    height: auto;
-    display: block;
-    flex: 0 0 auto;
-    animation: note-float 3s ease-in-out infinite;
-}
+
 #about{
       max-width: 1100px;
       overflow: visible;
