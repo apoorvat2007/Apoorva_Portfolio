@@ -52,12 +52,13 @@ nav a:hover {
 }
 
 #home {
+    max-width: 1100px;
       overflow: visible;
    font-family: "Jersey 15";
     padding: 18px 18px;
     background-color: #FFF;
     border-radius: 20px;
-    margin: 20px 20px 0;
+    margin: 20px auto 0;
     box-shadow: 0 3px 10px rgba(100, 80, 40, 0.08);
     min-height: 20vh;
     display: flex;
@@ -131,8 +132,13 @@ nav a:hover {
     max-width: 100%;
     height: auto;
 }
-.myphoto:hover{
-    transform: translateY(3px);
+.myphoto img{
+    display: block;
+    width: min(290px, 70vw);
+    height: min(290px, 70vw);
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
 }
 .sun {
      position:absolute;
@@ -174,5 +180,58 @@ nav a:hover {
 
     50% {
         transform: translateY(-8px);
+    }
+}
+.pi img{
+    width:50px;
+}
+.pi {
+     width: 50px;
+    height: auto;
+    display: block;
+    flex: 0 0 auto;
+    animation: note-float 3s ease-in-out infinite;
+}
+#about{
+      max-width: 1100px;
+      overflow: visible;
+   font-family: "Jersey 15";
+    padding: 18px 18px;
+    background-color: #FFF;
+    border-radius: 20px;
+      margin: 20px auto 0;
+    box-shadow: 0 3px 10px rgba(100, 80, 40, 0.08);
+    min-height: 20vh;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(24px, 4vw, 52px);
+    position: relative;
+    font-size: clamp(20px, 1.4vw, 26px);
+}
+#about::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    border-radius: inherit;
+    background: url("images/mathbg.jpg") center / cover no-repeat;
+    opacity: 0.2;
+}
+
+#about> * {
+    position: relative;
+    z-index: 1;
+}
+
+.about-content {
+    flex: 1;
+    max-width: 700px;
+}
+
+@media (max-width: 1100px) {
+    #about {
+        flex-direction: column;
     }
 }
