@@ -94,12 +94,12 @@ nav a:hover {
 
 .intro h1 {
     font-family: "Jersey 15";
-    font-size: 50px;
+    font-size:  clamp(2rem, 5vw, 90px);;
     color: #765B3D;
     margin: 15px 0;
 }
 
-.intro h3 {
+.intro h2 {
     font-size: 23px;
     color: #9B805E;
 }
@@ -128,7 +128,7 @@ nav a:hover {
 
 .pixelme img {
     display: block;
-    width: 600px;
+     width: clamp(450px, 50vw, 600px);
     max-width: 100%;
     height: auto;
 }
@@ -143,10 +143,10 @@ nav a:hover {
 .sun {
      position:absolute;
     top: 90px;
-    left: -10px;
+    left: 20px;
    height: auto;
     z-index: 2;
-    width: 90px;
+    width: clamp(50px, 50vw, 150px);
     animation: spin 15s  infinite;
     transform-origin: center;
 }
@@ -167,7 +167,7 @@ nav a:hover {
     }
 }
 .music-note{
-    width: 50px;
+     width: clamp(50px, 50vw, 60px);
     height: auto;
     display: block;
     flex: 0 0 auto;
