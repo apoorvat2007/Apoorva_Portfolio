@@ -5,7 +5,10 @@ body{
       font-family: "Jersey 15";
   font-weight: 100;
   font-style: normal;
-  cursor: url("images/pixelcursor.png") 4 4, auto;
+  cursor: url("images/pixelcursor-small.png") 0 0, auto;
+}
+a {
+    cursor: url("images/pixelcursor-small.png") 0 0, pointer;
 }
 nav {
     font-family: "Jersey 15";
