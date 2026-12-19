@@ -94,7 +94,7 @@ nav a:hover {
 
 .intro h1 {
     font-family: "Jersey 15";
-    font-size: 65px;
+    font-size: 50px;
     color: #765B3D;
     margin: 15px 0;
 }
@@ -146,13 +146,13 @@ nav a:hover {
     left: -10px;
    height: auto;
     z-index: 2;
-    width: 190px;
+    width: 90px;
     animation: spin 15s  infinite;
     transform-origin: center;
 }
 
 .sun img {
-    width:100px;
+    width:30px;
     display: block;
     width: 100%;
     height: auto;
