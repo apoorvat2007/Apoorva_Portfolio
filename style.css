@@ -142,7 +142,7 @@ nav a:hover {
 }
 .sun {
      position:absolute;
-    top: 50px;
+    top: 90px;
     left: -10px;
    height: auto;
     z-index: 2;
@@ -183,10 +183,12 @@ nav a:hover {
     }
 }
 .pi img{
-    width:50px;
+    width:20px;
 }
 .pi {
-     width: 50px;
+    top: 20px;
+    right:-90px;
+     width: 20px;
     height: auto;
     display: block;
     flex: 0 0 auto;
@@ -208,7 +210,7 @@ nav a:hover {
     align-items: center;
     gap: clamp(24px, 4vw, 52px);
     position: relative;
-    font-size: clamp(20px, 1.4vw, 26px);
+    font-size: clamp(1rem, calc(0.75rem + 1vw), 1.5rem);
 }
 #about::before {
     content: "";
@@ -228,6 +230,12 @@ nav a:hover {
 .about-content {
     flex: 1;
     max-width: 700px;
+}
+
+.section-label {
+    color: #9B805E;
+    font-size: clamp(1.5rem, calc(1rem + 1.5vw), 2.5rem);
+    font-weight: bold;
 }
 
 @media (max-width: 1100px) {
