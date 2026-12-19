@@ -134,15 +134,15 @@ nav a:hover {
 }
 .myphoto img{
     display: block;
-    width: min(290px, 70vw);
-    height: min(290px, 70vw);
+    width: min(500px, 70vw);
+    height: min(500px, 70vw);
     max-width: 100%;
     object-fit: cover;
     border-radius: 50%;
 }
 .sun {
      position:absolute;
-    top: 90px;
+    top: clamp(-20px, 50vw, 150px);
     left: 20px;
    height: auto;
     z-index: 2;
@@ -152,7 +152,6 @@ nav a:hover {
 }
 
 .sun img {
-    width:30px;
     display: block;
     width: 100%;
     height: auto;
