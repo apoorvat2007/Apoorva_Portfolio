@@ -132,7 +132,7 @@ nav a:hover {
 
 .pixelme img {
     display: block;
-    width: clamp(1000px, 50vw, 700px);
+    width: clamp(800px, 50vw, 1000px);
     max-width: 100%;
     height: auto;
 }
@@ -261,7 +261,7 @@ nav a:hover {
     }
 
     .pixelme {
-        flex: 0 0 46%;
+        flex: 0 0 60%;
     }
 
     .pixelme img {
